@@ -1,16 +1,58 @@
-# React + Vite
+# Crypto Communities Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, highly responsive Crypto Communities Dashboard built using **ReactJS (Vite)** and **Vanilla CSS**. The interface showcases crypto solutions, web3 ecosystems, community statistics, and financial tools.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo & Links
+- **Live Deployment**: [https://sreeshailam22.github.io/Crypto-Communities-Dashboard/](https://sreeshailam22.github.io/Crypto-Communities-Dashboard/)
+- **GitHub Repository**: [https://github.com/sreeshailam22/Crypto-Communities-Dashboard](https://github.com/sreeshailam22/Crypto-Communities-Dashboard)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Pinnacle Hero Section**: Displays community statistics dynamically (TPS, Supported Countries, Daily Trades) utilizing custom React count-up animations.
+- **Dynamic Solutions Grid**: Fetches data from a live solutions S3 API endpoint. Implements interactive tabs filtering (*All*, *Active*, *Coming Soon*), search filters, and custom local pagination controls.
+- **Glassmorphism Theme**: Dark background featuring glowing neon purple and gold highlights, custom SVG indicators, and micro-hover animations.
+- **Ecosystem Hub**: Showcases foundational products (Protoken, Stake UPRO, UPRO Bazaar) with glowing layout interactions.
+- **Responsive Drawer Navigation**: Toggle-ready hamburger navigation optimized for both desktop and mobile viewports.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Core**: ReactJS (Functional components & hooks)
+- **Styling**: Vanilla CSS (no CSS framework dependencies)
+- **Icons**: Lucide React & inline SVGs
+- **Build Tool**: Vite (bundling optimized build assets)
+- **Deployment**: GitHub Pages (`gh-pages` deployment module)
+
+---
+
+## 📦 Local Setup Instructions
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/sreeshailam22/Crypto-Communities-Dashboard.git
+   cd Crypto-Communities-Dashboard
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the local development server**:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173/](http://localhost:5173/) in your web browser.
+
+4. **Run production build**:
+   ```bash
+   npm run build
+   ```
+
+5. **Deploy to GitHub Pages**:
+   ```bash
+   npm run deploy
+   ```
